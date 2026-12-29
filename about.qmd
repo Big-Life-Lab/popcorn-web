@@ -97,6 +97,6 @@ POPCORN-NCD is registered with the [EQUATOR Network](https://www.equator-network
 
 ---
 
-**Funding:** Canadian Institutes for Health Research [CIHR FRN 162222]
+**Funding:** Canadian Institutes of Health Research [CIHR PJT-195829]
 
 **Institutional support:** The Ottawa Hospital Research Institute
